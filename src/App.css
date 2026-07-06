@@ -74,3 +74,35 @@
 .enter-btn:hover {
   transform: scale(1.05);
 }
+.subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  width: min(1000px, 90vw);
+  margin-top: 40px;
+}
+
+.subject-card {
+  background: rgba(255,255,255,0.08);
+  padding: 24px;
+  border-radius: 20px;
+  transition: .25s;
+  text-align: left;
+}
+
+.subject-card:hover {
+  transform: translateY(-6px);
+}
+
+.subject-icon {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+}
+
+.subject-card h2 {
+  margin-bottom: 10px;
+}
+
+.subject-card p {
+  color: #cbd5e1;
+}
